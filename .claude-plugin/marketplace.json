@@ -6,13 +6,13 @@
     "email": "info@langmail.me"
   },
   "metadata": {
-    "description": "AI agent skills from langmail",
+    "description": "Agent skills for handling email and calendar in Langmail.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "langmail",
-      "description": "Rules for handling emails, calendar appointments, and contacts in langmail",
+      "description": "Agent skills for handling email and calendar in Langmail.",
       "version": "1.0.0",
       "author": {
         "name": "langmail",
